@@ -6,7 +6,7 @@ from ox.base_objects.menu import Menu
 
 class AddNode(OXNode):
     node_type = 'add'
-    parm_lookup_dict = {'stdswitcher1': 'stdswitcher1', 'keep': 'keep', 'points': 'points', 'remove': 'remove', 'switcher1': 'switcher1', 'prims': 'prims', 'group': 'group', 'add': 'add', 'inc': 'inc', 'attrname': 'attrname', 'closedall': 'closedall', 'addparticlesystem': 'addparticlesystem', 'particlegroup': 'particlegroup', 'appendunusedtoparticlesystem': 'appendunusedtoparticlesystem', 'prim0': 'prim0', 'closed0': 'closed0', 'usept0': 'usept0', 'pt0x': 'pt0x', 'pt0y': 'pt0y', 'pt0z': 'pt0z', 'weight0': 'weight0'}
+    parm_lookup_dict = {'stdswitcher1': 'stdswitcher1', 'keep': 'keep', 'points': 'points', 'remove': 'remove', 'switcher1': 'switcher1', 'prims': 'prims', 'group': 'group', 'add': 'add', 'inc': 'inc', 'attrname': 'attrname', 'closedall': 'closedall', 'addparticlesystem': 'addparticlesystem', 'particlegroup': 'particlegroup', 'appendunusedtoparticlesystem': 'appendunusedtoparticlesystem', 'prim0': 'prim0', 'closed0': 'closed0'}
 
     def __init__(self, node=None, ox_parent=None, node_name=None):
         self.ox_parent = ox_parent
@@ -33,11 +33,6 @@ class AddNode(OXNode):
         self.parm_appendunusedtoparticlesystem = Parameter(parm=self.node.parm('appendunusedtoparticlesystem'))
         self.parm_prim0 = Parameter(parm=self.node.parm('prim0'))
         self.parm_closed0 = Parameter(parm=self.node.parm('closed0'))
-        self.parm_usept0 = Parameter(parm=self.node.parm('usept0'))
-        self.parm_pt0x = Parameter(parm=self.node.parm('pt0x'))
-        self.parm_pt0y = Parameter(parm=self.node.parm('pt0y'))
-        self.parm_pt0z = Parameter(parm=self.node.parm('pt0z'))
-        self.parm_weight0 = Parameter(parm=self.node.parm('weight0'))
 
         
         # parm menu vars:

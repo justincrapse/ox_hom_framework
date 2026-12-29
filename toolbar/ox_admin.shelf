@@ -148,6 +148,7 @@ for node in selected_nodes:
     <memberTool name="pyside"/>
     <memberTool name="save_as_code"/>
     <memberTool name="sandbox_2"/>
+    <memberTool name="all_node_generator"/>
   </toolshelf>
 
   <tool name="regenerate_node_classes" label="Regenerate Node Classes" icon="cat_blue_icon">

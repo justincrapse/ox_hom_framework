@@ -75,3 +75,13 @@ from .convexhull_node import ConvexhullNode
 from .polyreduce_node import PolyreduceNode
 from .divide_node import DivideNode
 from .groupdelete_node import GroupdeleteNode
+from .polyscalpel_node import PolyscalpelNode
+from .adaptiveprune_node import AdaptivepruneNode
+from .agent_node import AgentNode
+from .agentclip_node import AgentclipNode
+from .agentclipproperties_node import AgentclippropertiesNode
+from .agentcliptransitiongraph_node import AgentcliptransitiongraphNode
+from .agentcollisionlayer_node import AgentcollisionlayerNode
+from .agentconfigurejoints_node import AgentconfigurejointsNode
+from .agentconstraintnetwork_node import AgentconstraintnetworkNode
+from .agentdefinitioncache_node import AgentdefinitioncacheNode
